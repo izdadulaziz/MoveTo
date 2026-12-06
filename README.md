@@ -14,7 +14,7 @@ A lightweight, fast terminal directory-alias manager written in Java. Save frequ
 
 1. **Clone the repository and navigate into the project directory:**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/izdadulaziz/MoveTo.git
    cd mvto
    ```
 
