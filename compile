@@ -1,4 +1,19 @@
 #!/bin/sh
 
-mkdir build/
+echo "Create directory build/"
+mkdir -p build/
+
+echo "Create directory build/jar/"
+mkdir -p build/jar
+
+echo "Create directory build/bin/"
+mkdir -p build/bin
+
+echo "Compile file .java"
 javac Main.java -d build/
+
+echo "Create file MoveTo.jar"
+jar cfe build/jar/MoveTo.jar Main -C build .
+
+echo "Create file native from MoveTo.jar"
+native-image  -J-Xmx1536m --no-fallback -jar build/jar/MoveTo.jar build/bin/MoveTo

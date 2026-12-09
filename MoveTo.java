@@ -8,7 +8,7 @@ import java.util.Properties;
 
 public class MoveTo{
 
-  public static final String VERSION = "v1.0";
+  public static final String VERSION = "v2.0";
   public static final String FILE_CONFIG = "/.mvto.properties";
 
   public static String getPathConfig(){
